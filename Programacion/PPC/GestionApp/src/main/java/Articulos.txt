@@ -1,0 +1,20 @@
+ID: 41, Nombre: Cable RGB, Precio: 3.5, Categoria: CABLES, Disponibilidad: false.
+ID: 42, Nombre: Behringer Xenyx 802S, Precio: 89.0, Categoria: DJ, Disponibilidad: true.
+ID: 43, Nombre: TORRE RGB, Precio: 2.0, Categoria: PCS, Disponibilidad: true.
+ID: 44, Nombre: ALTAVOCES SONY, Precio: 1.0, Categoria: SONIDO, Disponibilidad: true.
+ID: 45, Nombre: MICROFONO WORTEX 2000, Precio: 2.0, Categoria: SONIDO, Disponibilidad: true.
+ID: 46, Nombre: TECLADO MILON, Precio: 2.0, Categoria: INSTRUMENTOS, Disponibilidad: false.
+ID: 47, Nombre: RAM 8GB CORSAIR, Precio: 1.0, Categoria: SOFTWARE, Disponibilidad: true.
+ID: 48, Nombre: SOPORTE TECLADO, Precio: 1.0, Categoria: SOPORTES, Disponibilidad: false.
+ID: 49, Nombre: XILOFONO MARC LOCS, Precio: 1.0, Categoria: INSTRUMENTOS, Disponibilidad: false.
+ID: 50, Nombre: CABLE ALIMENTACION 2m, Precio: 2.0, Categoria: CABLES, Disponibilidad: false.
+ID: 51, Nombre: Yamaha b1 PE, Precio: 30.0, Categoria: INSTRUMENTOS, Disponibilidad: true.
+ID: 52, Nombre: Millenium Focus 22 Drum Set Black, Precio: 50.0, Categoria: INSTRUMENTOS, Disponibilidad: true.
+ID: 53, Nombre: Native Instruments Traktor S4 MK3, Precio: 80.0, Categoria: DJ, Disponibilidad: false.
+ID: 54, Nombre: Steinberg Cubase Pro 12, Precio: 55.5, Categoria: SOFTWARE, Disponibilidad: true.
+ID: 55, Nombre: Avid Pro Tools Studio Perpetual, Precio: 58.0, Categoria: SOFTWARE, Disponibilidad: false.
+ID: 56, Nombre: pro snake TPY 2015 KPP, Precio: 4.99, Categoria: CABLES, Disponibilidad: true.
+ID: 57, Nombre: Millenium BS-2010, Precio: 20.8, Categoria: SOPORTES, Disponibilidad: true.
+ID: 58, Nombre: Cordoba F7 Flamenco Iberia, Precio: 50.99, Categoria: INSTRUMENTOS, Disponibilidad: true.
+ID: 59, Nombre: Yamaha V10 SG 4/4 OV, Precio: 100.99, Categoria: INSTRUMENTOS, Disponibilidad: true.
+ID: 60, Nombre: Behringer FBQ1502HD Ultragraph Pro, Precio: 10.0, Categoria: SONIDO, Disponibilidad: false.
