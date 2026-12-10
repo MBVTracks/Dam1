@@ -1,0 +1,14 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    text-align: center;
+    color: blue;   
+}
+#message{
+    text-align: center;
+    font-weight: bold;
+}
+#field{
+    text-align: center;
+}

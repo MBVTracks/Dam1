@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="CSS/Styles.css">
+        <script src="JavaScript/Script.js"></script>
+    </head>
+    <body>
+        <h1>Simon Swipe Game</h1>
+        <fieldset>
+            <legend>Field dimensions</legend>
+            <label>Rows: </label>
+            <input type="number" name="rows" value="3" min="2" max="5" id="row">
+            <label>Columns: </label>
+            <input type="number" name="columns" value="3" min="2" max="5" id="column">
+            <label for="level">Level</label>
+            <input type="range" min="1" max="3" id="lvl"></input>
+            <input type="submit" value="Create Field" id="create"></input>
+        </fieldset>
+        <div id="message">
+            <p id="playing"></p>
+        </div>
+        <div id="counters">
+            <div id="crono"></div>
+            <div id="score"></div>
+        </div>
+        <div id="field">
+        </div>
+    </body>
+</html>
